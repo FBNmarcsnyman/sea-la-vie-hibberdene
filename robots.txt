@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fbnmarcsnyman.github.io/sea-la-vie-hibberdene/sitemap.xml
